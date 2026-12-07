@@ -5,7 +5,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=githubpages&logoColor=58A6FF)](https://shivam-25.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-dixit-fde/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivam-25)
-[![Profile Views](https://komarev.com/ghpvc/?username=shivam-25&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/shivam-25)
 
 > ⚡ *Scope it with the people who do it by hand. Ship it behind a gate. Measure it before anyone trusts it.* ⚡
 
