@@ -123,8 +123,8 @@
 
 <div align="center">
 
-<a href="https://github.com/shivam-25/personal-finance-advisor-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shivam-25&repo=personal-finance-advisor-agent&theme=github_dark&hide_border=true" alt="personal-finance-advisor-agent"/></a>
-<a href="https://github.com/shivam-25/setuhaul-dock-agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shivam-25&repo=setuhaul-dock-agent&theme=github_dark&hide_border=true" alt="setuhaul-dock-agent"/></a>
+<a href="https://github.com/shivam-25/personal-finance-advisor-agent"><img src="https://raw.githubusercontent.com/shivam-25/shivam-25/main/assets/cards/personal-finance-advisor-agent.svg" alt="personal-finance-advisor-agent" width="420"/></a>
+<a href="https://github.com/shivam-25/setuhaul-dock-agent"><img src="https://raw.githubusercontent.com/shivam-25/shivam-25/main/assets/cards/setuhaul-dock-agent.svg" alt="setuhaul-dock-agent" width="420"/></a>
 
 </div>
 
@@ -134,8 +134,8 @@
 
 <div align="center">
 
-<a href="https://github.com/shivam-25/agentic-paypal-mcp"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shivam-25&repo=agentic-paypal-mcp&theme=github_dark&hide_border=true" alt="agentic-paypal-mcp"/></a>
-<a href="https://github.com/shivam-25/agentic-paypal"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shivam-25&repo=agentic-paypal&theme=github_dark&hide_border=true" alt="agentic-paypal"/></a>
+<a href="https://github.com/shivam-25/agentic-paypal-mcp"><img src="https://raw.githubusercontent.com/shivam-25/shivam-25/main/assets/cards/agentic-paypal-mcp.svg" alt="agentic-paypal-mcp" width="420"/></a>
+<a href="https://github.com/shivam-25/agentic-paypal"><img src="https://raw.githubusercontent.com/shivam-25/shivam-25/main/assets/cards/agentic-paypal.svg" alt="agentic-paypal" width="420"/></a>
 
 </div>
 
@@ -145,8 +145,7 @@
 
 <div align="center">
 
-<a href="https://github.com/shivam-25/feedback-sentiment-board"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shivam-25&repo=feedback-sentiment-board&theme=github_dark&hide_border=true" alt="feedback-sentiment-board"/></a>
-<a href="https://github.com/shivam-25/shivam-25.github.io"><img src="https://github-readme-stats.vercel.app/api/pin/?username=shivam-25&repo=shivam-25.github.io&theme=github_dark&hide_border=true" alt="portfolio"/></a>
+<a href="https://github.com/shivam-25/feedback-sentiment-board"><img src="https://raw.githubusercontent.com/shivam-25/shivam-25/main/assets/cards/feedback-sentiment-board.svg" alt="feedback-sentiment-board" width="420"/></a>
 
 </div>
 
@@ -171,12 +170,10 @@ The work that doesn't have a public link, because it runs for somebody.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shivam-25&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam-25&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="170" />
+<img src="https://raw.githubusercontent.com/shivam-25/shivam-25/main/assets/cards/stats.svg" alt="Contribution activity" width="440"/>
+<img src="https://raw.githubusercontent.com/shivam-25/shivam-25/main/assets/cards/languages.svg" alt="Languages" width="440"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivam-25&theme=github-dark-blue&hide_border=true" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=shivam-25&theme=darkhub&no-frame=true&row=1&column=6&margin-w=4" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivam-25&theme=github-dark-blue&hide_border=true" alt="Streak" />
 
 </div>
 

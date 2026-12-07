@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="180" viewBox="0 0 440 180">
+<rect x="0.5" y="0.5" width="439" height="179" rx="8" fill="#0D1117" stroke="#30363D"/>
+<text x="24" y="34" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600" fill="#58A6FF">What I write, and what in</text>
+<line x1="24" y1="46" x2="416" y2="46" stroke="#30363D"/>
+<circle cx="30" cy="66" r="5.5" fill="#DEA584"/>
+<text x="46" y="70" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.8" font-weight="600" fill="#C9D1D9">Rust</text>
+<text x="150" y="70" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.2" fill="#8B949E">streaming, LMDB state</text>
+<circle cx="30" cy="85" r="5.5" fill="#3178C6"/>
+<text x="46" y="89" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.8" font-weight="600" fill="#C9D1D9">TypeScript</text>
+<text x="150" y="89" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.2" fill="#8B949E">backends, agents, MCP</text>
+<circle cx="30" cy="104" r="5.5" fill="#3572A5"/>
+<text x="46" y="108" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.8" font-weight="600" fill="#C9D1D9">Python</text>
+<text x="150" y="108" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.2" fill="#8B949E">LangGraph, RAG, evals</text>
+<circle cx="30" cy="123" r="5.5" fill="#B07219"/>
+<text x="46" y="127" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.8" font-weight="600" fill="#C9D1D9">Java</text>
+<text x="150" y="127" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.2" fill="#8B949E">Spring Boot, Kafka</text>
+<circle cx="30" cy="142" r="5.5" fill="#AA6746"/>
+<text x="46" y="146" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.8" font-weight="600" fill="#C9D1D9">Solidity</text>
+<text x="150" y="146" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.2" fill="#8B949E">perps, ERC-4626 vaults</text>
+<circle cx="30" cy="161" r="5.5" fill="#00ADD8"/>
+<text x="46" y="165" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.8" font-weight="600" fill="#C9D1D9">Go</text>
+<text x="150" y="165" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.2" fill="#8B949E">exchange backend</text>
+</svg>
